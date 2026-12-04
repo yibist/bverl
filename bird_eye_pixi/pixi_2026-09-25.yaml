@@ -1,0 +1,14 @@
+# Camera calibration of the robot maus-pixi (IDS camera, photos 2688 x 1520).
+# For Pixi photos taken from 2026-09-25 to 2026-09-27. From git commit 8e71d80.
+image_recognition:
+  ros__parameters:
+    vision.calib.image_size: [2688, 1520]
+    vision.calib.camera_matrix: [1459.2254762941714, 0.0, 1371.7187047502905, 0.0, 1455.7463890839767, 786.1131643833169, 0.0, 0.0, 1.0]
+    vision.calib.dist_coeffs: [-0.057215261671589586, 0.14949964069734334, 0.003933205233245254, -0.00014951232188861234, -0.1994542194635483]
+    vision.calib.rms_reprojection_error_px: 0.6999946121947409
+    vision.calib.homography: [0.03776429317627706, 0.7003435971422873, -160.32083754192303, -0.7397105823457956, -0.17083570155748232, 1699.7533725830954, 2.6445632845243445e-05, -0.000313711745430398,
+      1.0]
+    vision.calib.out_size: 1300
+    vision.calib.mm_per_px: 0.3384615384615385
+    vision.calib.plate_center_px: [650.0, 650.0]
+    vision.calib.hotplate_diameter_mm: 400.0

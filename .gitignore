@@ -225,4 +225,6 @@ __marimo__/
 
 
 classes/*
+images/*
+temp/*
 .idea/
